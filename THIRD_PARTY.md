@@ -9,6 +9,4 @@
 
 ViceHook identifies its NativeDB source as [modpapi/scripthook-vi](https://github.com/modpapi/scripthook-vi), `nativedb/db/1794606036/native_table_full.json`, commit `505c54a`. Native wrappers in this assistant are adapted for the supported local build and are not unmodified database exports. No ScriptHook VI or MinHook binary/library is linked.
 
-The original WorldSmith commit used for the earliest assistant prototype was not recorded in the available source. This publication preserves its existing source attribution and the full upstream notice checked against the [STuchu mirror at ef4f3ca9a1dccbc6b03efbc39118f0f6408de1dc](https://github.com/STuchu/WorldSmithTrainerVI/tree/ef4f3ca9a1dccbc6b03efbc39118f0f6408de1dc); that mirror commit is the provenance of the notice copy, not a claim that it was the prototype's source revision.
-
-Local development also checked selected native contracts against the matching game image. Game executables, decompiled function dumps, IDA databases, raw memory dumps and user data are excluded. This package is source for an offline single-player mod, not a redistribution of the game.
+The exact WorldSmith revision used by the initial prototype is unspecified. The full upstream attribution notice is preserved from the [STuchu mirror at ef4f3ca9a1dccbc6b03efbc39118f0f6408de1dc](https://github.com/STuchu/WorldSmithTrainerVI/tree/ef4f3ca9a1dccbc6b03efbc39118f0f6408de1dc).
